@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GarageWorks · Car Maintenance &amp; Service Log | Polizuno Labs</title>
+<meta name="description" content="Explore GarageWorks for Android. Log repairs, track fuel economy and plan your next service. Get support and privacy information from Polizuno Labs.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+:root{--mint:#37eed2;--ink:#031b24;--paper:#fff8e9;--line:#254049;color-scheme:dark}
+body{margin:0;background:#041820;color:var(--paper);font:17px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:5px}a:hover{color:var(--mint)}:focus-visible{outline:3px solid #ff9040;outline-offset:4px}
+.wrap{width:min(86%,1180px);margin:auto}
+nav,.brand,footer,.links,.actions{display:flex;gap:26px;align-items:center;justify-content:space-between}
+nav{min-height:78px;font-size:15px;font-weight:600}
+nav a,.button{text-decoration:none}
+.brand{gap:12px;font-weight:800;font-size:19px;letter-spacing:-.6px}
+.brand img{border-radius:10px;width:42px}
+header{border-block:1px solid var(--line);background:#001c24;position:relative;isolation:isolate;overflow:hidden}
+.art{position:absolute;right:0;top:0;width:min(100%,1550px);height:100%;object-fit:cover;object-position:78% center;z-index:-2}
+header:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#001c24 4%,#001c24ed 29%,transparent 58%);z-index:-1}
+.intro{padding:clamp(82px,9.4vw,150px) 0}
+.tag{font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:800;color:var(--mint);display:flex;align-items:center;gap:15px}
+.tag:before{content:"";background:linear-gradient(90deg,var(--mint) 25%,transparent 25% 37%,var(--mint) 37% 62%,transparent 62% 75%,#ff8531 75%);width:32px;transform:skew(-27deg);height:17px;margin-left:5px}
+h1,h2{margin:0;line-height:1.03;font-family:Arial,sans-serif;font-weight:900;letter-spacing:-.065em}
+h1{font-size:min(6.35vw,98px);font-style:italic;margin:20px 0 12px -4px}
+.lead{font-size:clamp(18px,2vw,32px);letter-spacing:-1px;font-weight:600;margin:0}
+.actions{justify-content:flex-start;margin-top:34px;gap:20px;font-size:15px;font-weight:700}
+.button{display:inline-flex;align-items:center;gap:18px;padding:14px 20px;border-radius:9px;background:var(--mint);color:var(--ink)}
+.button:hover{background:white;color:var(--ink)}
+#features{padding:85px 0;display:grid;grid-template-columns:1.1fr 1fr;gap:9%;align-items:center}
+h2{font-size:clamp(38px,4.2vw,68px);margin:18px 0 32px}
+.phone{background:radial-gradient(ellipse,#105057,transparent 70%);text-align:center;grid-row:1;grid-column:2}
+#screen{display:block;width:min(100%,315px);height:auto;border-radius:32px;border:7px solid #061015;outline:2px solid #43616a;box-shadow:0 22px 45px #0006;margin:auto}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;display:flex;align-items:center;gap:16px;cursor:pointer;font-size:20px;font-weight:650;padding:17px 0;line-height:1.25}
+summary::-webkit-details-marker{display:none}
+summary span{color:#99b4b9;font:14px monospace}
+summary:after{content:"+";margin-left:auto}
+[open] summary{color:var(--mint)}[open] summary:after{content:"−"}
+details p,#support p{color:#bbced1;margin:0 0 22px 33px;max-width:48ch}
+#support{background:#092830;padding:60px 0}
+#support h2{margin-bottom:16px}
+#support p{margin-left:0}
+#support a{color:var(--mint);font-weight:bold;overflow-wrap:anywhere}
+footer.wrap{padding:28px 0;font-size:14px;color:#b9d1d3}
+@media(max-width:800px){
+.wrap{width:89%}nav{min-height:65px;font-size:14px}.links,nav{gap:14px}.brand{font-size:16px;gap:7px}.brand img{width:34px}
+.links a:first-child{display:none}
+.art{inset:auto 0 0 auto;width:158%;height:auto;max-width:none;mask-image:linear-gradient(transparent,#000 22%)}
+header:before{background:linear-gradient(#001c24 0%,#001c24 34%,transparent 64%)}
+.intro{padding:46px 0 68vw}h1{font-size:12.6vw;margin:15px 0 8px}.actions{margin-top:22px;font-size:14px}
+.lead{font-size:5.4vw}.button{padding:12px 15px}
+#features{display:flex;flex-direction:column;padding:50px 0;gap:36px}.copy,.phone{width:100%}#screen{width:min(78%,300px)}
+details p{font-size:16px}summary{font-size:18px}footer.wrap{flex-wrap:wrap;gap:15px}#support{padding:44px 0}
+}
+</style>
+</head>
+<body>
+<nav class="wrap" aria-label="Main"><a class="brand" href="index.html"><img src="icon.png" alt="">Polizuno Labs</a><div class="links"><a href="#features">Features</a><a href="#support">Support</a><a href="privacy.html">Privacy</a></div></nav>
+<header><img class="art" alt="" src="garage.webp"><div class="wrap intro">
+<div class="tag">Android app</div><h1>GarageWorks</h1><p class="lead">Car Maintenance &amp; Service Log</p>
+<div class="actions"><a class="button" href="#features">Explore the app <span aria-hidden="true">↓</span></a><a href="#support">Get support</a></div>
+</div></header>
+<main>
+<section class="wrap" id="features"><div class="copy">
+<div class="tag">Inside GarageWorks</div><h2>What did you fix<br>last time?</h2>
+<details open name="feature" data-id="0"><summary><span>01</span>Your garage</summary><p>Give each vehicle a photo and its own logbook. Hold and drag a card to put your daily driver first.</p></details>
+<details name="feature" data-id="3"><summary><span>02</span>Service history</summary><p>Look up the mileage, parts cost and repair notes from your last oil change or brake job.</p></details>
+<details name="feature" data-id="4"><summary><span>03</span>Reminders</summary><p>Set a date or mileage target. Check how much time or distance is left before your next service.</p></details>
+<details name="feature" data-id="5"><summary><span>04</span>Fuel economy</summary><p>Log fill-ups, mark full tanks and see how your fuel economy and spending change over time.</p></details>
+<details name="feature" data-id="7"><summary><span>05</span>Workshop notes</summary><p>Keep your oil capacity, tire pressures and lug nut torque handy alongside photos, PDFs and project notes.</p></details>
+</div><div class="phone"><img id="screen" src="screen0.webp" width="720" height="1311" alt="GarageWorks showing four sample vehicles"></div></section>
+<section id="support"><div class="wrap"><div class="tag">Polizuno Labs</div><h2>Need a hand?</h2><p>Email us with your phone model, Android version and what happened. Please leave out VINs, registration photos and backup files.</p><a href="mailto:polizunolabs@gmail.com">polizunolabs@gmail.com</a></div></section>
+</main>
+<footer class="wrap"><span>© Polizuno Labs</span><a href="privacy.html">GarageWorks privacy policy</a></footer>
+<script>
+const photo=document.getElementById('screen')
+for(const panel of document.querySelectorAll('details')){
+ panel.addEventListener('toggle',()=>{
+ if(!panel.open)return
+ photo.src='screen'+panel.dataset.id+'.webp'
+ photo.alt='GarageWorks sample screen — '+panel.querySelector('summary').lastChild.textContent
+ })
+}
+</script></body></html>
