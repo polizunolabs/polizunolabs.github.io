@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GarageWorks · Car Maintenance &amp; Service Log | Polizuno Labs</title>
-<meta name="description" content="Explore GarageWorks for Android. Log repairs, track fuel economy and plan your next service. Get support and privacy information from Polizuno Labs.">
+<title>GarageWorks · Vehicle &amp; Equipment Service Log | Polizuno Labs</title>
+<meta name="description" content="Explore GarageWorks Vehicle &amp; Equipment Service Log for Android. Track service for cars, motorcycles, RVs, trailers and lawn equipment. Get support and privacy information from Polizuno Labs.">
 <link rel="icon" href="icon.png">
 <style>
 *{box-sizing:border-box}
@@ -56,23 +56,43 @@ header:before{background:linear-gradient(#001c24 0%,#001c24 34%,transparent 64%)
 #features{display:flex;flex-direction:column;padding:50px 0;gap:36px}.copy,.phone{width:100%}#screen{width:min(78%,300px)}
 details p{font-size:16px}summary{font-size:18px}footer.wrap{flex-wrap:wrap;gap:15px}#support{padding:44px 0}
 }
+
+header{max-width:1920px;margin:auto;background:#001c24}
+header:before{display:none}
+header .art{display:block;position:static;width:100%;height:auto;mask-image:none}
+.tagline{font-size:clamp(16px,1.4vw,24px);color:#fff8e9;margin:0;line-height:1.4}
+@media(min-width:961px){
+ .intro{position:absolute;top:66%;left:4.25%;padding:0;width:32%}
+ .intro .tag,.intro h1,.intro .lead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden;white-space:nowrap;margin:0}
+ .actions{margin-top:1.25vw;font-size:clamp(14px,1.15vw,19px)}
+}
+@media(max-width:960px){
+ header{display:flex;flex-direction:column-reverse}
+ header .art{width:155%;align-self:flex-end;mask-image:linear-gradient(transparent,#000 18%),linear-gradient(90deg,transparent 35.8%,#000 38%);mask-composite:intersect}
+ .intro{padding:32px 0 0;z-index:1}
+ .intro h1{font-size:min(12.6vw,82px);margin:16px 0 5px}
+ .lead{font-size:min(5.4vw,28px);color:var(--mint)}
+ .tagline{margin-top:12px}
+ .actions{margin-top:18px}
+}
 </style>
 </head>
 <body>
 <nav class="wrap" aria-label="Main"><a class="brand" href="index.html"><img src="icon.png" alt="">Polizuno Labs</a><div class="links"><a href="#features">Features</a><a href="#support">Support</a><a href="privacy.html">Privacy</a></div></nav>
-<header><img class="art" alt="" src="garage.webp"><div class="wrap intro">
-<div class="tag">Android app</div><h1>GarageWorks</h1><p class="lead">Car Maintenance &amp; Service Log</p>
-<div class="actions"><a class="button" href="#features">Explore the app <span aria-hidden="true">↓</span></a><a href="#support">Get support</a></div>
+<header><img class="art" alt="A pickup, motorcycle and silver camper at sunset in the mountains" src="garage.webp"><div class="wrap intro">
+<div class="tag">Android app</div><h1>GarageWorks</h1><p class="lead">Vehicle &amp; Equipment Service Log</p>
+<p class="tagline">Everything you drive, tow or maintain.<br>One garage.</p><div class="actions"><a class="button" href="#features">Explore the app <span aria-hidden="true">↓</span></a><a href="#support">Get support</a></div>
 </div></header>
 <main>
 <section class="wrap" id="features"><div class="copy">
-<div class="tag">Inside GarageWorks</div><h2>What did you fix<br>last time?</h2>
-<details open name="feature" data-id="0"><summary><span>01</span>Your garage</summary><p>Give each vehicle a photo and its own logbook. Hold and drag a card to put your daily driver first.</p></details>
-<details name="feature" data-id="3"><summary><span>02</span>Service history</summary><p>Look up the mileage, parts cost and repair notes from your last oil change or brake job.</p></details>
-<details name="feature" data-id="4"><summary><span>03</span>Reminders</summary><p>Set a date or mileage target. Check how much time or distance is left before your next service.</p></details>
-<details name="feature" data-id="5"><summary><span>04</span>Fuel economy</summary><p>Log fill-ups, mark full tanks and see how your fuel economy and spending change over time.</p></details>
-<details name="feature" data-id="7"><summary><span>05</span>Workshop notes</summary><p>Keep your oil capacity, tire pressures and lug nut torque handy alongside photos, PDFs and project notes.</p></details>
-</div><div class="phone"><img id="screen" src="screen0.webp" width="720" height="1311" alt="GarageWorks showing four sample vehicles"></div></section>
+<div class="tag">Inside GarageWorks</div><h2>What’s in your garage?</h2>
+<details open name="feature" data-id="0"><summary><span>01</span>Your garage</summary><p>Choose a type when you add a vehicle. Give your pickup, motorcycle, camper, car, boat trailer or riding mower its own logbook. Hold and drag a card to move it.</p></details>
+<details name="feature" data-id="2"><summary><span>02</span>Motorcycle maintenance</summary><p>Log chain cleaning, tension adjustments and fork oil changes. Track front and rear tires separately and set a reminder for your next service.</p></details>
+<details name="feature" data-id="3"><summary><span>03</span>Service history</summary><p>Look up the mileage, parts cost and repair notes from your last oil change or brake job.</p></details>
+<details name="feature" data-id="4"><summary><span>04</span>Reminders</summary><p>Plan a trailer bearing repack by date, a truck oil change by mileage or a mower service by engine hours.</p></details>
+<details name="feature" data-id="5"><summary><span>05</span>Fuel economy</summary><p>Log fill-ups, mark full tanks and see how your fuel economy and spending change over time.</p></details>
+<details name="feature" data-id="7"><summary><span>06</span>Workshop notes</summary><p>Keep your oil capacity, tire pressures and lug nut torque handy alongside photos, PDFs and project notes.</p></details>
+</div><div class="phone"><img id="screen" src="screen0.webp" width="720" height="1311" alt="GarageWorks showing a pickup, sports car, boat trailer, camper, motorcycle and mower"></div></section>
 <section id="support"><div class="wrap"><div class="tag">Polizuno Labs</div><h2>Need a hand?</h2><p>Email us with your phone model, Android version and what happened. Please leave out VINs, registration photos and backup files.</p><a href="mailto:polizunolabs@gmail.com">polizunolabs@gmail.com</a></div></section>
 </main>
 <footer class="wrap"><span>© Polizuno Labs</span><a href="privacy.html">GarageWorks privacy policy</a></footer>
